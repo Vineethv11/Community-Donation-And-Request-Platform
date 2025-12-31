@@ -1,0 +1,137 @@
+2025-12-22T14:37:58.182Z - TypeError: next is not a function
+    at model.<anonymous> (C:\Users\USER\OneDrive\Desktop\Project\backend\models\User.js:34:9)
+    at Kareem.execPre (C:\Users\USER\OneDrive\Desktop\Project\backend\node_modules\kareem\index.js:63:39)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async model.$__save (C:\Users\USER\OneDrive\Desktop\Project\backend\node_modules\mongoose\lib\model.js:369:5)
+    at async model.save (C:\Users\USER\OneDrive\Desktop\Project\backend\node_modules\mongoose\lib\model.js:609:5)
+    at async C:\Users\USER\OneDrive\Desktop\Project\backend\routes\auth.js:124:17
+2025-12-22T14:39:29.234Z - TypeError: next is not a function
+    at model.<anonymous> (C:\Users\USER\OneDrive\Desktop\Project\backend\models\User.js:34:9)
+    at Kareem.execPre (C:\Users\USER\OneDrive\Desktop\Project\backend\node_modules\kareem\index.js:63:39)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async model.$__save (C:\Users\USER\OneDrive\Desktop\Project\backend\node_modules\mongoose\lib\model.js:369:5)
+    at async model.save (C:\Users\USER\OneDrive\Desktop\Project\backend\node_modules\mongoose\lib\model.js:609:5)
+    at async C:\Users\USER\OneDrive\Desktop\Project\backend\routes\auth.js:124:17
+2025-12-22T14:39:30.577Z - TypeError: next is not a function
+    at model.<anonymous> (C:\Users\USER\OneDrive\Desktop\Project\backend\models\User.js:34:9)
+    at Kareem.execPre (C:\Users\USER\OneDrive\Desktop\Project\backend\node_modules\kareem\index.js:63:39)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async model.$__save (C:\Users\USER\OneDrive\Desktop\Project\backend\node_modules\mongoose\lib\model.js:369:5)
+    at async model.save (C:\Users\USER\OneDrive\Desktop\Project\backend\node_modules\mongoose\lib\model.js:609:5)
+    at async C:\Users\USER\OneDrive\Desktop\Project\backend\routes\auth.js:124:17
+2025-12-22T14:43:20.599Z - TypeError: next is not a function
+    at model.<anonymous> (C:\Users\USER\OneDrive\Desktop\Project\backend\models\User.js:34:9)
+    at Kareem.execPre (C:\Users\USER\OneDrive\Desktop\Project\backend\node_modules\kareem\index.js:63:39)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async model.$__save (C:\Users\USER\OneDrive\Desktop\Project\backend\node_modules\mongoose\lib\model.js:369:5)
+    at async model.save (C:\Users\USER\OneDrive\Desktop\Project\backend\node_modules\mongoose\lib\model.js:609:5)
+    at async C:\Users\USER\OneDrive\Desktop\Project\backend\routes\auth.js:124:17
+2025-12-22T14:43:22.911Z - TypeError: next is not a function
+    at model.<anonymous> (C:\Users\USER\OneDrive\Desktop\Project\backend\models\User.js:34:9)
+    at Kareem.execPre (C:\Users\USER\OneDrive\Desktop\Project\backend\node_modules\kareem\index.js:63:39)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async model.$__save (C:\Users\USER\OneDrive\Desktop\Project\backend\node_modules\mongoose\lib\model.js:369:5)
+    at async model.save (C:\Users\USER\OneDrive\Desktop\Project\backend\node_modules\mongoose\lib\model.js:609:5)
+    at async C:\Users\USER\OneDrive\Desktop\Project\backend\routes\auth.js:124:17
+2025-12-22T14:43:43.568Z - TypeError: next is not a function
+    at model.<anonymous> (C:\Users\USER\OneDrive\Desktop\Project\backend\models\User.js:34:9)
+    at Kareem.execPre (C:\Users\USER\OneDrive\Desktop\Project\backend\node_modules\kareem\index.js:63:39)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async model.$__save (C:\Users\USER\OneDrive\Desktop\Project\backend\node_modules\mongoose\lib\model.js:369:5)
+    at async model.save (C:\Users\USER\OneDrive\Desktop\Project\backend\node_modules\mongoose\lib\model.js:609:5)
+    at async C:\Users\USER\OneDrive\Desktop\Project\backend\routes\auth.js:124:17
+2025-12-22T14:45:09.818Z - TypeError: next is not a function
+    at model.<anonymous> (C:\Users\USER\OneDrive\Desktop\Project\backend\models\User.js:34:9)
+    at Kareem.execPre (C:\Users\USER\OneDrive\Desktop\Project\backend\node_modules\kareem\index.js:63:39)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async model.$__save (C:\Users\USER\OneDrive\Desktop\Project\backend\node_modules\mongoose\lib\model.js:369:5)
+    at async model.save (C:\Users\USER\OneDrive\Desktop\Project\backend\node_modules\mongoose\lib\model.js:609:5)
+    at async C:\Users\USER\OneDrive\Desktop\Project\backend\routes\auth.js:124:17
+2025-12-22T14:45:11.193Z - TypeError: next is not a function
+    at model.<anonymous> (C:\Users\USER\OneDrive\Desktop\Project\backend\models\User.js:34:9)
+    at Kareem.execPre (C:\Users\USER\OneDrive\Desktop\Project\backend\node_modules\kareem\index.js:63:39)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async model.$__save (C:\Users\USER\OneDrive\Desktop\Project\backend\node_modules\mongoose\lib\model.js:369:5)
+    at async model.save (C:\Users\USER\OneDrive\Desktop\Project\backend\node_modules\mongoose\lib\model.js:609:5)
+    at async C:\Users\USER\OneDrive\Desktop\Project\backend\routes\auth.js:124:17
+2025-12-22T14:45:12.363Z - TypeError: next is not a function
+    at model.<anonymous> (C:\Users\USER\OneDrive\Desktop\Project\backend\models\User.js:34:9)
+    at Kareem.execPre (C:\Users\USER\OneDrive\Desktop\Project\backend\node_modules\kareem\index.js:63:39)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async model.$__save (C:\Users\USER\OneDrive\Desktop\Project\backend\node_modules\mongoose\lib\model.js:369:5)
+    at async model.save (C:\Users\USER\OneDrive\Desktop\Project\backend\node_modules\mongoose\lib\model.js:609:5)
+    at async C:\Users\USER\OneDrive\Desktop\Project\backend\routes\auth.js:124:17
+2025-12-22T14:45:13.386Z - TypeError: next is not a function
+    at model.<anonymous> (C:\Users\USER\OneDrive\Desktop\Project\backend\models\User.js:34:9)
+    at Kareem.execPre (C:\Users\USER\OneDrive\Desktop\Project\backend\node_modules\kareem\index.js:63:39)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async model.$__save (C:\Users\USER\OneDrive\Desktop\Project\backend\node_modules\mongoose\lib\model.js:369:5)
+    at async model.save (C:\Users\USER\OneDrive\Desktop\Project\backend\node_modules\mongoose\lib\model.js:609:5)
+    at async C:\Users\USER\OneDrive\Desktop\Project\backend\routes\auth.js:124:17
+2025-12-22T14:45:15.790Z - TypeError: next is not a function
+    at model.<anonymous> (C:\Users\USER\OneDrive\Desktop\Project\backend\models\User.js:34:9)
+    at Kareem.execPre (C:\Users\USER\OneDrive\Desktop\Project\backend\node_modules\kareem\index.js:63:39)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async model.$__save (C:\Users\USER\OneDrive\Desktop\Project\backend\node_modules\mongoose\lib\model.js:369:5)
+    at async model.save (C:\Users\USER\OneDrive\Desktop\Project\backend\node_modules\mongoose\lib\model.js:609:5)
+    at async C:\Users\USER\OneDrive\Desktop\Project\backend\routes\auth.js:124:17
+2025-12-22T14:45:16.702Z - TypeError: next is not a function
+    at model.<anonymous> (C:\Users\USER\OneDrive\Desktop\Project\backend\models\User.js:34:9)
+    at Kareem.execPre (C:\Users\USER\OneDrive\Desktop\Project\backend\node_modules\kareem\index.js:63:39)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async model.$__save (C:\Users\USER\OneDrive\Desktop\Project\backend\node_modules\mongoose\lib\model.js:369:5)
+    at async model.save (C:\Users\USER\OneDrive\Desktop\Project\backend\node_modules\mongoose\lib\model.js:609:5)
+    at async C:\Users\USER\OneDrive\Desktop\Project\backend\routes\auth.js:124:17
+2025-12-22T14:47:10.980Z - TypeError: next is not a function
+    at model.<anonymous> (C:\Users\USER\OneDrive\Desktop\Project\backend\models\User.js:34:9)
+    at Kareem.execPre (C:\Users\USER\OneDrive\Desktop\Project\backend\node_modules\kareem\index.js:63:39)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async model.$__save (C:\Users\USER\OneDrive\Desktop\Project\backend\node_modules\mongoose\lib\model.js:369:5)
+    at async model.save (C:\Users\USER\OneDrive\Desktop\Project\backend\node_modules\mongoose\lib\model.js:609:5)
+    at async C:\Users\USER\OneDrive\Desktop\Project\backend\routes\auth.js:124:17
+2025-12-22T14:47:11.911Z - TypeError: next is not a function
+    at model.<anonymous> (C:\Users\USER\OneDrive\Desktop\Project\backend\models\User.js:34:9)
+    at Kareem.execPre (C:\Users\USER\OneDrive\Desktop\Project\backend\node_modules\kareem\index.js:63:39)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async model.$__save (C:\Users\USER\OneDrive\Desktop\Project\backend\node_modules\mongoose\lib\model.js:369:5)
+    at async model.save (C:\Users\USER\OneDrive\Desktop\Project\backend\node_modules\mongoose\lib\model.js:609:5)
+    at async C:\Users\USER\OneDrive\Desktop\Project\backend\routes\auth.js:124:17
+2025-12-22T14:47:12.536Z - TypeError: next is not a function
+    at model.<anonymous> (C:\Users\USER\OneDrive\Desktop\Project\backend\models\User.js:34:9)
+    at Kareem.execPre (C:\Users\USER\OneDrive\Desktop\Project\backend\node_modules\kareem\index.js:63:39)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async model.$__save (C:\Users\USER\OneDrive\Desktop\Project\backend\node_modules\mongoose\lib\model.js:369:5)
+    at async model.save (C:\Users\USER\OneDrive\Desktop\Project\backend\node_modules\mongoose\lib\model.js:609:5)
+    at async C:\Users\USER\OneDrive\Desktop\Project\backend\routes\auth.js:124:17
+2025-12-22T14:49:41.715Z - TypeError: next is not a function
+    at model.<anonymous> (C:\Users\USER\OneDrive\Desktop\Project\backend\models\User.js:34:9)
+    at Kareem.execPre (C:\Users\USER\OneDrive\Desktop\Project\backend\node_modules\kareem\index.js:63:39)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async model.$__save (C:\Users\USER\OneDrive\Desktop\Project\backend\node_modules\mongoose\lib\model.js:369:5)
+    at async model.save (C:\Users\USER\OneDrive\Desktop\Project\backend\node_modules\mongoose\lib\model.js:609:5)
+    at async C:\Users\USER\OneDrive\Desktop\Project\backend\routes\auth.js:124:17
+2025-12-22T14:49:44.387Z - TypeError: next is not a function
+    at model.<anonymous> (C:\Users\USER\OneDrive\Desktop\Project\backend\models\User.js:34:9)
+    at Kareem.execPre (C:\Users\USER\OneDrive\Desktop\Project\backend\node_modules\kareem\index.js:63:39)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async model.$__save (C:\Users\USER\OneDrive\Desktop\Project\backend\node_modules\mongoose\lib\model.js:369:5)
+    at async model.save (C:\Users\USER\OneDrive\Desktop\Project\backend\node_modules\mongoose\lib\model.js:609:5)
+    at async C:\Users\USER\OneDrive\Desktop\Project\backend\routes\auth.js:124:17
+2025-12-22T14:49:44.888Z - TypeError: next is not a function
+    at model.<anonymous> (C:\Users\USER\OneDrive\Desktop\Project\backend\models\User.js:34:9)
+    at Kareem.execPre (C:\Users\USER\OneDrive\Desktop\Project\backend\node_modules\kareem\index.js:63:39)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async model.$__save (C:\Users\USER\OneDrive\Desktop\Project\backend\node_modules\mongoose\lib\model.js:369:5)
+    at async model.save (C:\Users\USER\OneDrive\Desktop\Project\backend\node_modules\mongoose\lib\model.js:609:5)
+    at async C:\Users\USER\OneDrive\Desktop\Project\backend\routes\auth.js:124:17
+2025-12-22T15:51:31.804Z - SyntaxError: Expected property name or '}' in JSON at position 1 (line 1 column 2)
+    at JSON.parse (<anonymous>)
+    at parse (C:\Users\USER\OneDrive\Desktop\Project\backend\node_modules\body-parser\lib\types\json.js:74:19)
+    at C:\Users\USER\OneDrive\Desktop\Project\backend\node_modules\body-parser\lib\read.js:163:18
+    at AsyncResource.runInAsyncScope (node:async_hooks:214:14)
+    at invokeCallback (C:\Users\USER\OneDrive\Desktop\Project\backend\node_modules\raw-body\index.js:238:16)
+    at done (C:\Users\USER\OneDrive\Desktop\Project\backend\node_modules\raw-body\index.js:227:7)
+    at IncomingMessage.onEnd (C:\Users\USER\OneDrive\Desktop\Project\backend\node_modules\raw-body\index.js:287:7)
+    at IncomingMessage.emit (node:events:518:28)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
